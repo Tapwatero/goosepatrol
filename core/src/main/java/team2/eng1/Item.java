@@ -20,20 +20,15 @@ public abstract class Item {
         @Override
         public Texture getTexture() {
             if (texture == null) {
-                if (Gdx.files.internal("Peashooter.png").exists()) {
-                    texture = new Texture("Peashooter.png");
-                } else {
-                    Pixmap pixmap = new Pixmap(8, 8, Pixmap.Format.RGBA8888);
-                    pixmap.setColor(Color.LIME);
-                    pixmap.fill();
-                    texture = new Texture(pixmap);
-                    pixmap.dispose();
-                }
+                Pixmap pixmap = new Pixmap(8, 8, Pixmap.Format.RGBA8888);
+                pixmap.setColor(Color.LIME);
+                pixmap.fill();
+                texture = new Texture(pixmap);
+                pixmap.dispose();
             }
             return texture;
         }
 
- feature/peashooter-item
         @Override
         public void use() {
             team2.eng1.Peashooter.getInstance().triggerFire();
@@ -46,11 +41,6 @@ public abstract class Item {
     }
 
     public static class PineappleGrenade extends Item {
-
-    
-
-    public static class PineappleGrenade extends Item{
- main
         PineappleHandler pineappleState = PineappleHandler.getInstance();
         PlayerActorState playerState = PlayerActorState.getInstance();
         private Texture texture;

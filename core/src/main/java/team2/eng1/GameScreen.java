@@ -82,7 +82,6 @@ public class GameScreen implements Screen {
 
     PineappleHandler pineappleState = PineappleHandler.getInstance();
 
-    Peashooter peashooter = Peashooter.getInstance();
 
     public GameScreen(final GoosePatrol game) {
         this.game = game;
@@ -104,7 +103,6 @@ public class GameScreen implements Screen {
         busRenderer = new BusRenderer();
 
         movementHandler = new MovementHandler();
-        peashooter = new Peashooter();
 
         geeseAnimator.create();
         playerAnimator.create();
